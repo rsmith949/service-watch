@@ -6,6 +6,7 @@ annotated-types==0.8.0
     # via pydantic
 anyio==4.15.1
     # via
+    #   fastapi
     #   httpx
     #   starlette
     #   watchfiles
@@ -15,7 +16,7 @@ certifi==2026.7.22
     #   httpx
 click==8.5.0
     # via uvicorn
-fastapi==0.141.1
+fastapi==0.165.0
     # via -r requirements.in
 h11==0.16.0
     # via
@@ -25,19 +26,21 @@ httpcore==1.0.9
     # via httpx
 httptools==0.8.0
     # via uvicorn
-httpx==0.28.1
+httpx==0.29.0
     # via -r requirements.in
 idna==3.19
     # via
     #   anyio
     #   httpx
+opentelemetry-api==1.45.3
+    # via fastapi
 pydantic==2.13.5
     # via
     #   fastapi
     #   pydantic-settings
 pydantic-core==2.46.5
     # via pydantic
-pydantic-settings==2.15.0
+pydantic-settings==2.16.3
     # via -r requirements.in
 python-dotenv==1.2.3
     # via
@@ -49,17 +52,18 @@ starlette==1.6.0
     # via fastapi
 typing-extensions==4.16.0
     # via
-    #   anyio
     #   fastapi
+    #   opentelemetry-api
     #   pydantic
     #   pydantic-core
+    #   pydantic-settings
     #   typing-inspection
 typing-inspection==0.4.4
     # via
     #   fastapi
     #   pydantic
     #   pydantic-settings
-uvicorn==0.52.4
+uvicorn[standard]==0.55.0
     # via -r requirements.in
 uvloop==0.22.1
     # via uvicorn
